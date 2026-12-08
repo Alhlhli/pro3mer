@@ -3,14 +3,6 @@
 # مركز تثبيت وتحديث البرامج — pro3mer
 
 
-<img width="1317" height="1096" alt="image" src="https://github.com/user-attachments/assets/d678e594-cc94-4f0e-bf4a-e81f194ea4be" />
-
-
-
-<img width="646" height="638" alt="image" src="https://github.com/user-attachments/assets/8c2c79e8-3166-46c9-aed3-844b134a2f38" />
-
-
-
 **Software Deployment & Update Center (v11.0 — Latest-Links Edition)**
 
 أداة سطح مكتب خفيفة وسريعة لنظام ويندوز لتنزيل وتثبيت وتحديث أهم البرامج بعد الفورمات بصمت وتلقائياً من مصادرها الرسمية، بواجهة عصرية (عربي / إنجليزي • فاتح / داكن) وبدون أي متطلبات تشغيل خارجية.
@@ -24,6 +16,14 @@
 </div>
 
 ---
+
+<img width="1317" height="1096" alt="image" src="https://github.com/user-attachments/assets/d678e594-cc94-4f0e-bf4a-e81f194ea4be" />
+
+
+
+<img width="646" height="638" alt="image" src="https://github.com/user-attachments/assets/8c2c79e8-3166-46c9-aed3-844b134a2f38" />
+
+
 
 
 
